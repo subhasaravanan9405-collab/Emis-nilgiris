@@ -1,0 +1,4 @@
+project_id = "jeusdvulyzoylymodqkt"
+
+[functions.seed-database]
+verify_jwt = false
